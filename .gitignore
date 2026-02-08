@@ -1,0 +1,13 @@
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Dependencies
+node_modules/
+
+# Build / IDE
+dist
+.DS_Store
+*.log
